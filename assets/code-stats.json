@@ -1,6 +1,6 @@
 {
-  "total_lines": 93832,
-  "files": 905,
+  "total_lines": 94704,
+  "files": 908,
   "repos": 20,
   "languages": [
     {
@@ -29,19 +29,19 @@
       "files": 37
     },
     {
+      "name": "Go",
+      "lines": 3444,
+      "files": 24
+    },
+    {
       "name": "JavaScript",
       "lines": 2862,
       "files": 49
     },
     {
-      "name": "Go",
-      "lines": 2743,
-      "files": 22
-    },
-    {
       "name": "Bourne Shell",
-      "lines": 2040,
-      "files": 17
+      "lines": 2179,
+      "files": 18
     },
     {
       "name": "CSS",
@@ -74,6 +74,11 @@
       "files": 4
     },
     {
+      "name": "Prisma Schema",
+      "lines": 300,
+      "files": 1
+    },
+    {
       "name": "Maven",
       "lines": 295,
       "files": 4
@@ -82,11 +87,6 @@
       "name": "Python",
       "lines": 290,
       "files": 4
-    },
-    {
-      "name": "Prisma Schema",
-      "lines": 268,
-      "files": 1
     },
     {
       "name": "Properties",
