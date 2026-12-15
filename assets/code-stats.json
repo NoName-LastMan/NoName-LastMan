@@ -1,7 +1,7 @@
 {
-  "total_lines": 93699,
-  "files": 905,
-  "repos": 20,
+  "total_lines": 109705,
+  "files": 1021,
+  "repos": 21,
   "languages": [
     {
       "name": "JSX",
@@ -24,9 +24,24 @@
       "files": 190
     },
     {
+      "name": "GDScript",
+      "lines": 8650,
+      "files": 45
+    },
+    {
       "name": "Rust",
       "lines": 5109,
       "files": 37
+    },
+    {
+      "name": "Godot Scene",
+      "lines": 4247,
+      "files": 25
+    },
+    {
+      "name": "Godot Resource",
+      "lines": 3109,
+      "files": 46
     },
     {
       "name": "JavaScript",
