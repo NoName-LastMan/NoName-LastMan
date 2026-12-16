@@ -1,6 +1,6 @@
 {
-  "total_lines": 109705,
-  "files": 1021,
+  "total_lines": 102641,
+  "files": 1016,
   "repos": 21,
   "languages": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "name": "TypeScript",
-      "lines": 23846,
-      "files": 115
+      "lines": 16557,
+      "files": 110
     },
     {
       "name": "PHP",
@@ -44,14 +44,14 @@
       "files": 46
     },
     {
+      "name": "Go",
+      "lines": 2993,
+      "files": 23
+    },
+    {
       "name": "JavaScript",
       "lines": 2862,
       "files": 49
-    },
-    {
-      "name": "Go",
-      "lines": 2774,
-      "files": 23
     },
     {
       "name": "CSS",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Bourne Shell",
-      "lines": 2179,
+      "lines": 2185,
       "files": 18
     },
     {
